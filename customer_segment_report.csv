@@ -1,0 +1,5 @@
+Segment,Customers,TotalRevenue,AvgRevenue,AvgOrders,AvgOrderValue,AvgRecency
+⚠️ At-Risk Customers,1096,572007.73,521.9,1.58,325.5,244.52
+🏢 Bulk Buyers,2,245656.1,122828.05,1.5,80709.92,162.5
+💎 VIP Customers,17,1781236.07,104778.59,75.76,2023.55,5.82
+🟢 Core Customers,3224,6288308.99,1950.47,4.81,390.54,39.91

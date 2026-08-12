@@ -1,0 +1,38 @@
+[
+    {
+        "segment": "\u26a0\ufe0f At-Risk Customers",
+        "customers": 1096,
+        "total_revenue": 572007.73,
+        "average_revenue": 521.9,
+        "average_orders": 1.58,
+        "average_order_value": 325.5,
+        "average_recency_days": 244.52
+    },
+    {
+        "segment": "\ud83c\udfe2 Bulk Buyers",
+        "customers": 2,
+        "total_revenue": 245656.1,
+        "average_revenue": 122828.05,
+        "average_orders": 1.5,
+        "average_order_value": 80709.92,
+        "average_recency_days": 162.5
+    },
+    {
+        "segment": "\ud83d\udc8e VIP Customers",
+        "customers": 17,
+        "total_revenue": 1781236.07,
+        "average_revenue": 104778.59,
+        "average_orders": 75.76,
+        "average_order_value": 2023.55,
+        "average_recency_days": 5.82
+    },
+    {
+        "segment": "\ud83d\udfe2 Core Customers",
+        "customers": 3224,
+        "total_revenue": 6288308.99,
+        "average_revenue": 1950.47,
+        "average_orders": 4.81,
+        "average_order_value": 390.54,
+        "average_recency_days": 39.91
+    }
+]
